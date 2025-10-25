@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there. I'm Martín 👋
+# About me
+I am an enthusiastic beginner programmer eager to create and collaborate on new projects.
+I'm looking to collaborate on open source proyects. 
 
 <!--
 **luisramen/luisramen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
